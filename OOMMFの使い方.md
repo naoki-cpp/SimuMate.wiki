@@ -26,7 +26,7 @@ OOMMFが起動するとまず最初にmmLaunchという名前のウィンドウ�
 - mmSolve2D: to control the 2D solver
 - Oxsii: to control the 3D solver
 
-OOMMFでは.imfファイルで記述された問題を解く．2Dの問題はmmSolve2D，3Dの問題はOxsiiで解く．
+OOMMFでは.mifファイルで記述された問題を解く．2Dの問題はmmSolve2D，3Dの問題はOxsiiで解く．
 mmSolve2DまたはOxsiiが吐く結果をmmArchive，mmDataTable，mmDisp，mmGraph
 などに送るとデータを保存したり可視化したりすることができる．
 問題の飽和磁化や物質を変更するにはmmProbEdを使うとよい．
