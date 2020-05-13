@@ -22,3 +22,5 @@ OOMMFが起動するとまず最初にmmLaunchという名前のウィンドウ�
 - mmProbEd: to grab/modify a problem for mmSolve2D or Oxsii
 - mmSolve2D: to control the 2D solver
 - Oxsii: to control the 3D solver
+## Examples
+`/home/docker/.local/oommf/app/oxs/examples`にすぐに使える.imfファイルが入っている．
