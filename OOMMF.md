@@ -6,7 +6,9 @@ OOMMFはLandau-Lifshitz方程式
 
 <img src="https://latex.codecogs.com/gif.latex?\frac{d}{dt}\vec{M}=-|\overline{\gamma}|\vec{M}\times{}\vec{H}_{{\mathrm{eff}}}-\frac{|\overline{\gamma}|\alpha}{M_{s}}\vec{M}\times{}(\vec{M}\times{}\vec{H}_{\mathrm{eff}})" />
 
-を積分して磁化を数値計算する．Landau-Lifshitz-Gilbert方程式の場合は[ここ](https://math.nist.gov/oommf/doc/userguide12b3/userguide/Standard_Oxs_Ext_Child_Clas.html#eq:oxsllode)を参照．
+を積分して磁化を数値計算する．ここで<img src="https://latex.codecogs.com/gif.latex?\overline{\gamma}" />はLandau-Lifshitz gyromagnetic ratio．<img src="https://latex.codecogs.com/gif.latex?\alpha" />はダンピング係数．
+
+Landau-Lifshitz-Gilbert方程式の場合は[ここ](https://math.nist.gov/oommf/doc/userguide12b3/userguide/Standard_Oxs_Ext_Child_Clas.html#eq:oxsllode)を参照．
 
 ## 参考文献
 - [OOMMF公式HP](https://math.nist.gov/oommf/) 
