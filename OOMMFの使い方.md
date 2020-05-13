@@ -31,6 +31,6 @@ mmSolve2DまたはOxsiiが吐く結果をmmArchive，mmDataTable，mmDisp，mmGr
 などに送るとデータを保存したり可視化したりすることができる．
 問題の飽和磁化や物質を変更するにはmmProbEdを使うとよい．
 ## Examples
-`/home/docker/.local/oommf/app/oxs/examples`にすぐに使える.imfファイルが入っている．
+`/home/docker/.local/oommf/app/oxs/examples`にすぐに使える.mifファイルが入っている．
 ## 参考文献
 - [User's Guide](https://math.nist.gov/oommf/doc/userguide12a5/userguide12a5_20120928.pdf)
